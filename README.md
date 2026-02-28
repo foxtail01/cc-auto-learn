@@ -18,13 +18,13 @@ A **global knowledge base** + **learning protocol** injected into `~/.claude/CLA
 ## Quick Start
 
 ```bash
-curl -sL https://raw.githubusercontent.com/foxtail01/claude-auto-learn/main/setup.sh | bash
+curl -sL https://raw.githubusercontent.com/foxtail01/cc-auto-learn/main/setup.sh | bash
 ```
 
 Or clone and run:
 
 ```bash
-git clone https://github.com/foxtail01/claude-auto-learn.git
+git clone https://github.com/foxtail01/cc-auto-learn.git
 bash claude-auto-learn/setup.sh
 ```
 
